@@ -65,7 +65,6 @@
   <remove-project name="platform/external/expat" />
   <remove-project name="platform/external/sqlite" />
   <remove-project name="platform/external/libjpeg-turbo" />
-  <remove-project name="platform/external/bouncycastle" />
   <remove-project name="platform/external/chromium-webview" />
   <remove-project name="platform/external/freetype" />
   <remove-project name="platform/external/dng_sdk"/>
